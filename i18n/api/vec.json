@@ -1,0 +1,24 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"apihelp-jsonconfig-summary": "Parmete l’aceso direto a’l sotosistema JsonConfig.",
+	"apihelp-jsonconfig-param-command": "Cuałe sotoasion far so JsonConfig:",
+	"apihelp-jsonconfig-paramvalue-command-status": "Mostra ła configurasion de JsonConfig.",
+	"apihelp-jsonconfig-paramvalue-command-reset": "Cava łe configurasion da ła cache. Ghe vołe el paràmetro $1title e el dirito jsonconfig-flush.",
+	"apihelp-jsonconfig-paramvalue-command-reload": "Ricàrega e salva in cache łe configurasion da l’arxivio de configurasion. Ghe vołe el paràmetro $1title e el dirito jsonconfig-reset.",
+	"apihelp-jsonconfig-param-namespace": "Nùmaro de’l spasio dei nomi de’l tìtoło da ełaborar.",
+	"apihelp-jsonconfig-param-title": "Tìtoło da ełaborar sensa el prefiso de’l spasio dei nomi.",
+	"apihelp-jsonconfig-param-content": "Par $1command=reload, dòpara sto contenuto invese de cueło atuałe.",
+	"apihelp-jsonconfig-example-1": "Mostra ła configurasion",
+	"apihelp-jsonconfig-example-2": "Reinpòsta [[Data:Brazil/Amazonas.map]]",
+	"apihelp-jsonconfig-example-3": "Ricarega [[Data:Brazil/Amazonas.map]]",
+	"apihelp-jsondata-summary": "Recupera dati JSON łocałixà.",
+	"apihelp-jsondata-param-title": "Tìtoło da recuperar. El spasio dei nomi predefinìo el xe «Data:»",
+	"apihelp-jsondata-example-1": "Recupera el contenuto JSON de ła pàjina Sample.tab łocałixà inte ła łengua de l’utensa",
+	"apihelp-jsondata-example-2": "Recupera el contenuto JSON de ła pàjina Sample.tab łocałixà in francese",
+	"apierror-jsonconfig-paramrequired": "El paràmetro <var>$1</var> el xe obłigatorio par sto comando.",
+	"apierror-jsonconfig-badtitle": "Ła pàjina indicà dai paràmetri <var>namespace</var> e <var>title</var> no ła xe vàłida o no ła xe rejistrà inte ła configurasion de JsonConfig."
+}
