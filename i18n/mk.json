@@ -58,7 +58,7 @@
 	"jsonconfig-type-abbr-boolean": "(Бл)",
 	"jsonconfig-type-name-boolean": "Булови",
 	"jsonconfig-license": "Податоците се достапни под $1.",
-	"jsonconfig-license-not-set": "Уредувајќи ја страницава се согласувате дека ги објавувате придонесите согласно лиценцата укажана во полето <code>license</code>.",
+	"jsonconfig-license-not-set": "Кога ја уредувате страницава, се согласувате дека ги објавувате придонесите согласно лиценцата укажана во полето <code>license</code>.",
 	"jsonconfig-license-name-CC0-1.0": "Криејтив комонс Нула",
 	"jsonconfig-license-name-CC-BY-1.0": "Криејтив комонс Наведи извор 1.0",
 	"jsonconfig-license-name-CC-BY-2.0": "Криејтив комонс Наведи извор 2.0",
