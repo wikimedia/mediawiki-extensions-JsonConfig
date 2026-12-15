@@ -2,9 +2,11 @@
 	"@metadata": {
 		"authors": [
 			"Nayvik",
-			"VASANTH S.N."
+			"VASANTH S.N.",
+			"Srf123"
 		]
 	},
+	"jsonconfig-edit-action-cancel": "ರದ್ದುಮಾಡಿ",
 	"jsonconfig-optional-field": "(ಐಚ್ಛಿಕ)",
 	"jsonconfig-type-name-number": "ಸಂಖ್ಯೆ"
 }
