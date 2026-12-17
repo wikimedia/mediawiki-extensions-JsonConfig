@@ -1,8 +1,11 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"jsonconfig-err-category-name-invalid": "ونکی چیز دی 'name' خاصیت ہووݨی چاہیدی ہے جیہڑی تند ہووے",
+	"jsonconfig-err-category-sort-invalid": "ونکی 'sort' خاصیت تند ہووݨی چاہیدی ہے",
 	"jsonconfig-globaljsonlinks-on-wiki": "$2 تے ورتݨ"
 }
