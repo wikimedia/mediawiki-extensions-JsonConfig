@@ -1,0 +1,30 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"apihelp-jsonconfig-summary": "JsonConfig ذیلی نظام تک براہ راست رسائی ݙیندے۔",
+	"apihelp-jsonconfig-param-command": "JsonConfig تے کہڑا ذیلی عمل کرݨا ہے:",
+	"apihelp-jsonconfig-paramvalue-command-status": "JsonConfig ترتیب ݙکھیندے۔",
+	"apihelp-jsonconfig-paramvalue-command-reset": "ترتیب کیش توں صاف کریندے۔ $1title پیرامیٹر تے jsonconfig-flush حق درکار ہے۔",
+	"apihelp-jsonconfig-paramvalue-command-reload": "ترتیباں کُوں ترتیب ذخیرے توں دوبارہ لوڈ کریندی اتے کیش کریندی ہے۔ $1title پیرامیٹر اتے jsonconfig-reset حق درکار ہے۔",
+	"apihelp-jsonconfig-param-namespace": "عمل کرݨ آلے عنوان دا ناں دی جاہ نمبر۔",
+	"apihelp-jsonconfig-param-title": "ناں دی جاہ سابقے دے بغیر عمل کرݨ آلا عنوان۔",
+	"apihelp-jsonconfig-param-content": "$1command=reload کیتے، ایندی بجائے ایہ مواد ورتو۔",
+	"apihelp-jsonconfig-example-1": "ترتیب ݙکھائو",
+	"apihelp-jsonconfig-example-2": "[[Data:Brazil/Amazonas.map]] دوبارہ مقرر کرو",
+	"apihelp-jsonconfig-example-3": "[[Data:Brazil/Amazonas.map]] دوبارہ لوڈ کرو",
+	"apihelp-jsondata-summary": "مقامی JSON ڈیٹا گھنو۔",
+	"apihelp-jsondata-param-title": "گھنݨ آلا عنوان۔ طے شدہ طور تے ناں دی جاہ \"Data:\" سمجھی ویندی ہے",
+	"apihelp-jsondata-example-1": "Sample.tab صفحے دا JSON مواد گھنو، صارف دی زبان وچ مقامی کیتا گیا",
+	"apihelp-jsondata-example-2": "Sample.tab صفحے دا JSON مواد گھنو، فرانسیسی وچ مقامی کیتا گیا",
+	"apihelp-jsontransform-summary": "Lua فنکشن ولوں بدلیا گیا JSON ڈیٹا گھنو۔",
+	"apihelp-jsontransform-param-title": "ناں دی جاہ سابقے دے بغیر عمل کرݨ آلا عنوان۔",
+	"apihelp-jsontransform-param-jtmodule": "Lua ماڈیول دا ناں جتھوں تبدیلی کوڈ لوڈ کرݨا ہے۔ طے شدہ طور تے Module: ناں دی جاہ۔",
+	"apihelp-jsontransform-param-jtfunction": "چلاوݨ آلے Lua فنکشن دا ناں",
+	"apihelp-jsontransform-param-jtargs": "Lua تبدیلی فنکشن کوں دلیل دے طور تے بھیجݨ آلیاں سٹرنگاں دی ترتیب",
+	"apihelp-jsontransform-example-1": "Sample.tab صفحے دا JSON مواد گھنو، Lua تبدیلی وچوں گزار تے",
+	"apierror-jsonconfig-paramrequired": "پیرامیٹر <var>$1</var> ایں حکم کیتے درکار ہے۔",
+	"apierror-jsonconfig-badtitle": "<var>namespace</var> اتے <var>title</var> پیرامیٹراں نال متعین کیتا گیا صفحہ یا تاں غلط ہے یا JsonConfig ماڈل ورتیندا کائنی پیا۔"
+}
