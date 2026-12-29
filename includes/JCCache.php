@@ -55,24 +55,26 @@ class JCCache {
 				return $this->content;
 			}
 
-			$value = $this->cache->getWithSetCallback(
-				$this->key,
-				$this->cacheExpiration,
-				function ( $oldValue, &$ttl ) {
-					// If the content is invalid, store an empty string to prevent repeated attempts
-					$content = $this->fetchContent() ?: '';
+			$callback = function ( $oldValue, &$ttl ) {
+				// If the content is invalid, store an empty string to prevent repeated attempts
+				$content = $this->fetchContent() ?: '';
 
-					if ( !$content ) {
-						$ttl = 10;
-					}
-
-					if ( !is_string( $content ) ) {
-						$content = $content->getText();
-					}
-
-					return $content;
+				if ( !$content ) {
+					$ttl = 10;
 				}
-			);
+
+				if ( !is_string( $content ) ) {
+					$content = $content->getText();
+				}
+
+				return $content;
+			};
+
+			$value = $this->cache->buildGetWithSetCallback()
+				->rawKey( $this->key )
+				->lifetime( $this->cacheExpiration )
+				->callback( $callback )
+				->fetch();
 
 			if ( $value === '' ) {
 				$this->content = false;
